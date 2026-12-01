@@ -8,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rithikaujjalsingh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0E14)](https://www.linkedin.com/in/rithikaujjalsingh)
 [![Credly](https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0A0E14)](https://www.credly.com/users/rithika-ujjalsingh)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-@RogueCypher-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=0A0E14)](https://profile.hackthebox.com/profile/019e9bba-c95a-711b-aa0a-d74a9545f052)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-RithikaUjjalsingh-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0A0E14)](https://tryhackme.com/p/RithikaUjjalsingh)
 [![Email](https://img.shields.io/badge/Email-rithika.ujjalsingh@gmail.com-E8A33D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0E14)](mailto:rithika.ujjalsingh@gmail.com)
 
 </div>
@@ -32,6 +33,36 @@
 I started in IT support and kept going deeper into the systems underneath it. For two years I handled Level 2 support for hardware, software and network issues, coordinated escalations with internal teams and vendors, and ran hands-on technical training.
 
 To go beyond what a job covers, I built a home lab and a set of documented projects: an Active Directory attack and defense lab, a red-team C2 simulation, a network IDS written in Python, a 13-project IT support portfolio, and a self-hosted SOC with Wazuh and Suricata. I am now studying an MCA with a Cyber Security specialization at VIT Online, and I keep practising on Hack The Box and other platforms.
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> highlights`
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Active Directory red team**<br/>
+Sliver C2, SharpHound and BloodHound CE against a lab domain, finished with a penetration-test report.<br/>
+[Repository](https://github.com/rithika-ujjalsingh/Full-Red-Team-C2-Infrastructure)
+
+</td>
+<td width="33%" valign="top">
+
+**Network IDS from scratch**<br/>
+Python, Scapy and Flask. Live alerts on a dashboard, built and debugged in a Kali VM.<br/>
+[Repository](https://github.com/rithika-ujjalsingh/ids-network-project)
+
+</td>
+<td width="33%" valign="top">
+
+**IT support portfolio**<br/>
+13 documented sub-projects covering networking, Windows and Linux administration, Active Directory and incident response.<br/>
+[Repository](https://github.com/rithika-ujjalsingh/IT-Support-Portfolio-Projects)
+
+</td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -159,7 +190,7 @@ flowchart LR
 | **MCA, Cyber Security (VIT Online)** | ![In progress](https://img.shields.io/badge/-1st_semester-E8A33D?style=flat-square) | Postgraduate program in progress |
 | **Hack The Box** | ![In progress](https://img.shields.io/badge/-active-E8A33D?style=flat-square) | Profile [@RogueCypher](https://profile.hackthebox.com/profile/019e9bba-c95a-711b-aa0a-d74a9545f052). Interests: web application, enterprise network, vulnerability assessment. Skills practised: LFI, RFI, OS command injection, file system configuration, packet capture analysis. Tools: tcpdump, Splunk, Metasploit, Nmap |
 | **Hack The Box badges** | ![Earned](https://img.shields.io/badge/-earned-2ea44f?style=flat-square) | Our Favorite Seabird, Philomath, Academician, Unwavering User, Binary Duo Explorer, Cyber Rookie 365 |
-| **TryHackMe** | ![In progress](https://img.shields.io/badge/-Jr_Penetration_Tester_path-E8A33D?style=flat-square) | Learning path in progress |
+| **TryHackMe** | ![Active](https://img.shields.io/badge/-active-E8A33D?style=flat-square) | Profile [RithikaUjjalsingh](https://tryhackme.com/p/RithikaUjjalsingh). Member since Nov 2023, working through learning rooms and paths |
 | **PortSwigger Web Security Academy** | ![Practised](https://img.shields.io/badge/-SQLi_XSS_CSRF_auth_labs-2ea44f?style=flat-square) | Labs on SQL injection, XSS, CSRF and authentication |
 | **DVWA** | ![Practised](https://img.shields.io/badge/-all_security_levels-2ea44f?style=flat-square) | Practised across all security levels |
 | **Home SOC Lab** | ![In progress](https://img.shields.io/badge/-expanding-E8A33D?style=flat-square) | Extending Wazuh and Suricata monitoring |
@@ -212,6 +243,19 @@ Verified on Credly: [credly.com/users/rithika-ujjalsingh](https://www.credly.com
 | ISC2 Candidate | ISC2 | valid to May 2027 |
 | Certified Ethical Cracker Training Program (completion) | infySEC | Nov 2023 |
 | Ethical Hacking and Cyber Security Workshop (participation) | Techobytes Technologies, IIT Madras Research Park | Oct 2025 |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> contact`
+
+| | |
+|---|---|
+| Email | [rithika.ujjalsingh@gmail.com](mailto:rithika.ujjalsingh@gmail.com) |
+| LinkedIn | [linkedin.com/in/rithikaujjalsingh](https://www.linkedin.com/in/rithikaujjalsingh) |
+| Portfolio | [rithika-ujjalsingh.github.io](https://rithika-ujjalsingh.github.io) |
+| Credly | [credly.com/users/rithika-ujjalsingh](https://www.credly.com/users/rithika-ujjalsingh) |
+| TryHackMe | [RithikaUjjalsingh](https://tryhackme.com/p/RithikaUjjalsingh) |
+| Hack The Box | [@RogueCypher](https://profile.hackthebox.com/profile/019e9bba-c95a-711b-aa0a-d74a9545f052) |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
