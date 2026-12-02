@@ -21,8 +21,8 @@
 |---|---|
 | **Based in** | Chennai, India |
 | **Experience** | IT Support Engineer (L2), Apr 2024 to Jul 2026 (2 years 2 months) |
-| **Studying** | MCA with Cyber Security specialization, VIT Online (1st semester) |
-| **Background** | B.E. Computer Science and Engineering, Anna University (First Class) |
+| **Studying** | MCA with Cyber Security specialization, VIT Online (24-month mixed-mode programme, started August 2026, 1st semester) |
+| **Background** | B.E. Computer Science and Engineering, Anna University (First Class, CGPA 8.27) |
 | **Focus** | IT support, networking, Windows Server and Active Directory, security monitoring |
 | **Home lab** | VMware lab with a Windows Server domain, pfSense, Kali Linux, Wazuh and Suricata |
 
@@ -32,7 +32,7 @@
 
 I started in IT support and kept going deeper into the systems underneath it. For two years I handled Level 2 support for hardware, software and network issues, coordinated escalations with internal teams and vendors, and ran hands-on technical training.
 
-To go beyond what a job covers, I built a home lab and a set of documented projects: an Active Directory attack and defense lab, a red-team C2 simulation, a network IDS written in Python, a 13-project IT support portfolio, and a self-hosted SOC with Wazuh and Suricata. I am now studying an MCA with a Cyber Security specialization at VIT Online, and I keep practising on Hack The Box and other platforms.
+To go beyond what a job covers, I built a home lab and a set of documented projects: an Active Directory attack and defense lab, a red-team C2 simulation, a network IDS written in Python, a 13-project IT support portfolio, and a self-hosted SOC with Wazuh and Suricata. I am now studying an MCA with a Cyber Security specialization at VIT Online, and I keep practising on Hack The Box Academy and TryHackMe.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -107,8 +107,8 @@ Python, Scapy and Flask. Live alerts on a dashboard, built and debugged in a Kal
 
 | | Program | Status |
 |---|---|---|
-| 🎓 | **MCA, Cyber Security specialization**, VIT Online | ![In progress](https://img.shields.io/badge/status-1st_semester-E8A33D?style=flat-square) |
-| 🎓 | **B.E. Computer Science and Engineering**, T.S.M. Jain College of Technology (Anna University), 2020 to 2023 | ![First Class](https://img.shields.io/badge/First_Class-2ea44f?style=flat-square) |
+| 🎓 | **MCA, Cyber Security specialization**, VIT Online (Vellore Institute of Technology) | ![In progress](https://img.shields.io/badge/status-since_Aug_2026-E8A33D?style=flat-square) |
+| 🎓 | **B.E. Computer Science and Engineering**, T.S.M. Jain College of Technology (Anna University), 2020 to 2023 | ![First Class](https://img.shields.io/badge/First_Class_CGPA_8.27-2ea44f?style=flat-square) |
 | 🎓 | **Diploma in Computer Engineering**, Adhiparasakthi Polytechnic College, 2016 to 2019 | ![First Class with Distinction](https://img.shields.io/badge/First_Class_with_Distinction-2ea44f?style=flat-square) |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -187,10 +187,10 @@ flowchart LR
 
 | Track | Status | Details |
 |---|---|---|
-| **MCA, Cyber Security (VIT Online)** | ![In progress](https://img.shields.io/badge/-1st_semester-E8A33D?style=flat-square) | Postgraduate program in progress |
-| **Hack The Box** | ![In progress](https://img.shields.io/badge/-active-E8A33D?style=flat-square) | Profile [@RogueCypher](https://profile.hackthebox.com/profile/019e9bba-c95a-711b-aa0a-d74a9545f052). Interests: web application, enterprise network, vulnerability assessment. Skills practised: LFI, RFI, OS command injection, file system configuration, packet capture analysis. Tools: tcpdump, Splunk, Metasploit, Nmap |
-| **Hack The Box badges** | ![Earned](https://img.shields.io/badge/-earned-2ea44f?style=flat-square) | Our Favorite Seabird, Philomath, Academician, Unwavering User, Binary Duo Explorer, Cyber Rookie 365 |
-| **TryHackMe** | ![Active](https://img.shields.io/badge/-active-E8A33D?style=flat-square) | Profile [RithikaUjjalsingh](https://tryhackme.com/p/RithikaUjjalsingh). Member since Nov 2023, working through learning rooms and paths |
+| **MCA, Cyber Security (VIT Online)** | ![In progress](https://img.shields.io/badge/-since_Aug_2026-E8A33D?style=flat-square) | 24-month mixed-mode programme, currently in the 1st semester. Semester 1: Discrete Mathematical Structures, Python Programming, Data Structures and Algorithms, Operating Systems, Database Systems |
+| **Hack The Box Academy** | ![In progress](https://img.shields.io/badge/-level_10-E8A33D?style=flat-square) | Profile [@RogueCypher](https://profile.hackthebox.com/profile/019e9bba-c95a-711b-aa0a-d74a9545f052). Completed modules: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Networking. Interests: web application, enterprise network, vulnerability assessment |
+| **Hack The Box badges** | ![Earned](https://img.shields.io/badge/-earned-2ea44f?style=flat-square) | Module badges: Philomath, Academician, Our Favorite Seabird, Everything Is Connected. Custom badges: Unwavering User, Cyber Rookie 365, Binary Duo Explorer |
+| **TryHackMe** | ![Active](https://img.shields.io/badge/-active-E8A33D?style=flat-square) | Profile [RithikaUjjalsingh](https://tryhackme.com/p/RithikaUjjalsingh). Member since Nov 2023, working through learning rooms |
 | **PortSwigger Web Security Academy** | ![Practised](https://img.shields.io/badge/-SQLi_XSS_CSRF_auth_labs-2ea44f?style=flat-square) | Labs on SQL injection, XSS, CSRF and authentication |
 | **DVWA** | ![Practised](https://img.shields.io/badge/-all_security_levels-2ea44f?style=flat-square) | Practised across all security levels |
 | **Home SOC Lab** | ![In progress](https://img.shields.io/badge/-expanding-E8A33D?style=flat-square) | Extending Wazuh and Suricata monitoring |
